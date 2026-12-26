@@ -4,7 +4,7 @@ import { getPosts } from '@/lib/sheets'
 export const revalidate = 3600 // Revalidate every hour
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-    const baseUrl = 'https://blog.justinsaju.me'
+    const baseUrl = 'https://blogs.justinsaju.in'
 
     // Fetch all posts
     const posts = await getPosts()

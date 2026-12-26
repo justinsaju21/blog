@@ -44,7 +44,7 @@ export function AboutPreview() {
                                     <ArrowUpRight className="w-4 h-4" />
                                 </Link>
                                 <a
-                                    href="https://justinjose.dev" // Replace with actual portfolio URL
+                                    href="https://justinsaju.in"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center gap-2 px-6 py-3 rounded-xl glass text-foreground hover:glow transition-all"
